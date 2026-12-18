@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kushal | Junior Programmer at GSK</title>
+<meta name="claude:search" content="Animated dark portfolio of Kushal, a junior programmer at GSK, B.Pharm graduate, GPAT and NIPER JEE qualified, in Bangalore. Features a live risk-score calculator, animated charts and a technical deep dive of ADRSense, a FAERS-based machine learning drug safety tool.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0912;--surface:rgba(255,255,255,.045);--ink:#F1EEFF;--muted:#A59FC4;--line:rgba(160,140,255,.22);--p:#7C5CFF;--p2:#C06BFF;--teal:#3CC4BF;--signal:#FF5A68;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="light"]{--bg:#F4F2FF;--surface:rgba(255,255,255,.75);--ink:#1A1433;--muted:#5C5680;--line:rgba(100,80,220,.2);--p:#6244E8;--p2:#A23FE0;--teal:#0F7C7A;--signal:#D62839;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit}:focus-visible{outline:2px solid var(--p2);outline-offset:3px}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;margin:0;line-height:1.1;letter-spacing:-.02em}
+#prog{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--p),var(--p2),var(--teal));z-index:20}
+#pc{position:fixed;inset:0;z-index:0;pointer-events:none}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:.34;z-index:0;pointer-events:none;animation:float 16s ease-in-out infinite alternate}
+.o1{width:420px;height:420px;background:var(--p);top:-120px;left:-100px}
+.o2{width:360px;height:360px;background:var(--p2);bottom:-80px;right:-80px;animation-duration:20s}
+@keyframes float{to{transform:translate(70px,50px) scale(1.15)}}
+#glow{position:fixed;width:340px;height:340px;margin:-170px 0 0 -170px;border-radius:50%;background:radial-gradient(circle,rgba(124,92,255,.2),transparent 65%);pointer-events:none;z-index:0;left:-400px;top:0}
+.wrap{position:relative;z-index:1;max-width:1060px;margin:0 auto;padding:0 24px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:16px 22px;margin-top:14px;border:1px solid var(--line);border-radius:99px;background:var(--surface);backdrop-filter:blur(14px);font-size:15px;position:sticky;top:10px;z-index:5}
+nav div{display:flex;gap:20px;align-items:center}
+nav a{text-decoration:none;color:var(--muted);transition:color .2s}nav a:hover{color:var(--ink)}
+.theme{all:unset;cursor:pointer;color:var(--muted)}
+.hero{display:grid;gap:36px;padding:64px 0 44px;align-items:center}
+@media (min-width:820px){.hero{grid-template-columns:1.2fr 1fr}}
+h1{font-size:clamp(40px,7vw,74px)}
+.name{background:linear-gradient(90deg,var(--p),var(--p2),var(--teal),var(--p));background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 6s linear infinite}
+@keyframes shine{to{background-position:300% 0}}
+.role{font:500 clamp(19px,3vw,26px) "Space Grotesk",sans-serif;margin:16px 0 0;min-height:1.5em;color:var(--muted)}
+.role::after{content:"";display:inline-block;width:2px;height:1em;background:var(--p2);margin-left:4px;vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.lead{max-width:50ch;color:var(--muted);margin:14px 0 0}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.chip{border:1px solid var(--line);background:var(--surface);border-radius:99px;padding:5px 14px;font-size:14px;position:relative;overflow:hidden}
+.chip::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(192,107,255,.35),transparent 70%);transform:translateX(-120%);animation:sweep 4.5s ease-in-out infinite}
+.chip:nth-child(2)::after{animation-delay:.6s}.chip:nth-child(3)::after{animation-delay:1.2s}
+@keyframes sweep{60%,100%{transform:translateX(120%)}}
+.cta{display:flex;gap:12px;margin-top:26px;flex-wrap:wrap}
+.btn{padding:12px 22px;border-radius:10px;border:1px solid var(--line);text-decoration:none;font-weight:500;font-size:15px;background:var(--surface);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 8px 28px -8px var(--p)}
+.btn.fill{background:linear-gradient(135deg,var(--p),var(--p2));border-color:transparent;color:#fff}
+.avatar{position:relative;width:min(290px,70vw);aspect-ratio:1;margin:0 auto}
+.ring{position:absolute;inset:0;border-radius:50%;background:conic-gradient(var(--p),var(--p2),var(--teal),var(--p));animation:spin 8s linear infinite;filter:blur(2px)}
+.ring::after{content:"";position:absolute;inset:6px;border-radius:50%;background:var(--bg)}
+.face{position:absolute;inset:14px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3a2d78,#150f33);display:grid;place-items:center;overflow:hidden;box-shadow:0 0 70px -10px var(--p);animation:bob 5s ease-in-out infinite}
+.face span{font:700 110px "Space Grotesk",sans-serif;color:#fff;opacity:.9}
+.face img{width:100%;height:100%;object-fit:cover}
+.dot{position:absolute;inset:-18px;animation:spin 12s linear infinite}
+.dot i{position:absolute;top:50%;left:0;width:12px;height:12px;border-radius:50%;background:var(--signal);box-shadow:0 0 16px var(--signal)}
+.dot.b{animation-duration:18s;animation-direction:reverse;inset:-34px}.dot.b i{background:var(--teal);box-shadow:0 0 16px var(--teal);left:auto;right:0}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-8px)}}
+.marq{overflow:hidden;border-block:1px solid var(--line);padding:14px 0;margin:10px 0;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marq div{display:flex;gap:40px;width:max-content;animation:mq 26s linear infinite;font:500 18px "Space Grotesk",sans-serif;color:var(--muted)}
+.marq span::before{content:"\2726";color:var(--p2);margin-right:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:54px 0}
+h2{font-size:clamp(28px,4.5vw,42px);margin-bottom:12px}
+h2::after{content:"";display:block;height:3px;width:0;margin-top:10px;border-radius:3px;background:linear-gradient(90deg,var(--p),var(--p2));transition:width .9s .3s}
+.in h2::after{width:72px}
+h3.sub{font-size:24px;margin:34px 0 14px}
+.meta{color:var(--muted);max-width:66ch;margin:0 0 26px}
+.card{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 24px;backdrop-filter:blur(10px);transition:transform .15s ease-out,border-color .3s,box-shadow .3s}
+.card:hover{border-color:var(--p2);box-shadow:0 18px 50px -20px var(--p)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-bottom:22px}
+.stat b{display:block;font:700 clamp(30px,4vw,40px) "Space Grotesk",sans-serif;background:linear-gradient(90deg,var(--p2),var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:var(--muted);font-size:14px}
+.flow{display:grid;grid-template-columns:230px 1fr;gap:22px;align-items:start}
+.steps{list-style:none;margin:0;padding:0}
+.steps button{all:unset;cursor:pointer;display:block;width:100%;padding:10px 14px;border-radius:10px;color:var(--muted);font-size:15px;transition:background .2s,color .2s,transform .2s}
+.steps button:hover{color:var(--ink);transform:translateX(4px)}
+.steps button[aria-selected="true"]{background:linear-gradient(90deg,rgba(124,92,255,.3),transparent);color:var(--ink);font-weight:500}
+.detail h3{font-size:24px;margin-bottom:8px}.detail p{margin:0;color:var(--muted)}
+.swap{animation:swap .4s ease}@keyframes swap{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+.sim{display:grid;gap:28px}
+@media (min-width:820px){.sim{grid-template-columns:1.15fr .85fr}}
+.ctl label{display:block;font-size:14px;color:var(--muted);margin-bottom:12px}
+.ctl output{float:right;color:var(--ink);font-weight:500}
+.ctl input[type=range]{width:100%;accent-color:var(--p2)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+select{width:100%;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px;font:inherit;font-size:15px;margin-top:4px}
+.out{text-align:center}
+.gauge{width:100%;max-width:300px}
+.gauge path{fill:none;stroke-width:16;stroke-linecap:round}
+#arc{transition:stroke-dashoffset .8s cubic-bezier(.2,.7,.2,1),stroke .4s}
+#idx{font:700 52px/1 "Space Grotesk",sans-serif;margin-top:-62px;position:relative}
+#cat{font:500 20px "Space Grotesk",sans-serif;margin-top:6px}
+#bk{font-size:13px;color:var(--muted);margin-top:14px;line-height:1.7;font-family:ui-monospace,Menlo,monospace}
+.charts{display:grid;gap:22px}
+@media (min-width:820px){.charts{grid-template-columns:1fr 1.7fr}}
+.donut{display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center}
+.donut svg{width:170px;height:170px;transform:rotate(-90deg)}
+.donut circle{fill:none;stroke-width:16}
+#dn{stroke-dasharray:0 314;transition:stroke-dasharray 1.6s cubic-bezier(.2,.7,.2,1) .2s}
+.in #dn{stroke-dasharray:290.9 314}
+.leg{font-size:14px;color:var(--muted)}.leg i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px}
+.bars{display:grid;gap:11px}
+.bar{display:grid;grid-template-columns:54px 1fr 56px;gap:12px;align-items:center;font-size:15px;color:var(--muted)}
+.bar .t{background:var(--line);border-radius:99px}
+.bar i{display:block;height:12px;border-radius:99px;background:linear-gradient(90deg,var(--p),var(--p2));width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.bar.hl i{background:linear-gradient(90deg,var(--teal),#7DE8B0)}
+.bar b{color:var(--ink);font-family:"Space Grotesk",sans-serif}
+.cap{font-size:14px;color:var(--muted);margin:14px 0 0}
+.code{font:14px/1.75 ui-monospace,Menlo,Consolas,monospace;overflow-x:auto;white-space:pre;margin:0;color:var(--ink)}
+.k{color:var(--p2)}.f{color:var(--teal)}.n{color:#FF9A4D}.c{color:var(--muted)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.two h3{font-size:22px;margin-bottom:10px}.two ul{margin:0;padding-left:18px;color:var(--muted)}.two li{margin:5px 0}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:3px 14px;font-size:14px;color:var(--muted);transition:all .2s}
+.tags li:hover{background:var(--p);color:#fff;transform:translateY(-2px)}
+.tl{position:relative;margin:0;padding:0 0 0 28px;list-style:none}
+.tl::before{content:"";position:absolute;left:6px;top:8px;bottom:8px;width:2px;background:linear-gradient(var(--p),var(--p2),transparent);transform-origin:top;transform:scaleY(0);transition:transform 1.4s ease .2s}
+.in .tl::before{transform:scaleY(1)}
+.tl li{position:relative;margin-bottom:24px}
+.tl li::before{content:"";position:absolute;left:-28px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--p2)}
+.tl li.now::before{background:var(--signal);border-color:var(--signal);animation:pulse 2s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,90,104,.6)}100%{box-shadow:0 0 0 14px transparent}}
+.tl b{font:700 20px "Space Grotesk",sans-serif}.tl small{color:var(--muted);display:block}.tl span{color:var(--muted)}
+.helix{display:flex;flex-direction:column;gap:6px;width:130px}
+.rg{position:relative;height:14px}
+.rg i,.rg u{position:absolute;top:2px;left:50%;width:10px;height:10px;margin-left:-5px;border-radius:50%;text-decoration:none}
+.rg i{background:var(--p2);box-shadow:0 0 12px var(--p2);animation:hx 3s ease-in-out infinite;animation-delay:var(--d)}
+.rg u{background:var(--teal);box-shadow:0 0 12px var(--teal);animation:hx 3s ease-in-out infinite;animation-delay:calc(var(--d) - 1.5s)}
+.rg s{position:absolute;top:6px;left:50%;width:100px;height:2px;margin-left:-50px;text-decoration:none;background:linear-gradient(90deg,var(--p2),var(--teal));opacity:.6;animation:hl 3s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes hx{0%,100%{transform:translateX(-50px) scale(.8)}50%{transform:translateX(50px) scale(1.15)}}
+@keyframes hl{0%,50%,100%{transform:scaleX(1)}25%,75%{transform:scaleX(0)}}
+.ach{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px;margin-bottom:22px}
+.ach .card{text-align:center;overflow:hidden}
+.ach b{display:block;font:700 21px "Space Grotesk",sans-serif}
+.ach span{color:var(--muted);font-size:14px}
+.ach .card::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 30%,rgba(192,107,255,.22),transparent 70%);transform:translateX(-120%);animation:sweep 5s ease-in-out infinite;pointer-events:none}
+.ach .card:nth-child(2)::after{animation-delay:.7s}.ach .card:nth-child(3)::after{animation-delay:1.4s}
+.crew{width:76%;height:auto;animation:bob 3s ease-in-out infinite}
+.shine{animation:shn 3.5s ease-in-out infinite}
+@keyframes shn{0%{transform:translateX(-12px) skewX(-20deg)}60%,100%{transform:translateX(72px) skewX(-20deg)}}
+.face{background:#F0F0F0}
+.ident{width:100%;height:100%;display:block}
+.cell{transform-box:fill-box;transform-origin:center;animation:pop 6s ease-in-out infinite;animation-delay:calc(var(--i)*.07s)}
+@keyframes pop{0%{transform:scale(0);opacity:0}8%{transform:scale(1.18);opacity:1}13%,86%{transform:scale(1);opacity:1}94%,100%{transform:scale(0);opacity:0}}
+footer{padding:50px 0 70px;text-align:center}
+footer p{color:var(--muted);margin:10px auto 22px;max-width:48ch}
+footer h2::after{margin-inline:auto}
+.reveal{opacity:0;transform:translateY(26px) scale(.98);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:720px){.flow,.two{grid-template-columns:1fr}.steps{display:flex;overflow-x:auto;gap:4px}.steps button{white-space:nowrap;width:auto}nav div{gap:12px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}.in #dn{stroke-dasharray:290.9 314}}
+</style>
+</head>
+<body>
+<div id="prog"></div><canvas id="pc"></canvas>
+<div class="orb o1"></div><div class="orb o2"></div><div id="glow"></div>
+<div class="wrap">
+<nav><strong style="font-family:'Space Grotesk',sans-serif;font-size:19px">Kushal</strong>
+<div><a href="#experience">Experience</a><a href="#adrsense">ADRSense</a><a href="#more">Skills</a><a href="#contact">Contact</a><button class="theme" id="theme" aria-label="Toggle light or dark theme">Theme</button></div></nav>
+
+<header class="hero">
+<div>
+<h1>Hi, I'm <span class="name">Kushal</span></h1>
+<p class="role" id="role"></p>
+<p class="lead">Junior Programmer at GSK. B.Pharm graduate from Bangalore, using Python, SQL and SAS to work with drug safety and clinical data.</p>
+<div class="cta"><a class="btn fill" href="#adrsense">See ADRSense</a><a class="btn" href="#contact">Contact me</a></div>
+</div>
+<div class="avatar"><div class="ring"></div><div class="dot"><i></i></div><div class="dot b"><i></i></div>
+<div class="face"><svg class="ident" viewBox="0 0 70 70" role="img" aria-label="Pixel identicon avatar"><rect width="70" height="70" fill="#F0F0F0"/><rect class="cell" style="--i:0" x="17" y="6" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:1" x="39" y="6" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:2" x="6" y="17" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:3" x="28" y="17" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:4" x="50" y="17" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:5" x="17" y="28" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:6" x="28" y="28" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:7" x="39" y="28" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:8" x="6" y="50" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:9" x="17" y="50" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:10" x="39" y="50" width="11" height="11" fill="#FA8072"/><rect class="cell" style="--i:11" x="50" y="50" width="11" height="11" fill="#FA8072"/></svg></div></div>
+</header>
+
+<div class="marq" aria-hidden="true"><div id="mq"></div></div>
+
+<section id="experience" class="reveal">
+<h2>Experience</h2>
+<ol class="tl">
+<li class="now"><b>Junior Programmer, GSK</b><small>Present</small><span>Programming in a pharma setting.</span></li>
+<li><b>GMP manufacturing intern, Micro Labs Ltd</b><small>Internship</small><span>Hands-on exposure to good manufacturing practice in a pharma plant.</span></li>
+<li><b>B.Pharm, PES University</b><small>Graduated 2026</small><span>Capstone project: ADRSense, a drug safety ML tool.</span></li>
+</ol>
+</section>
+
+<section id="adrsense" class="reveal">
+<h2>ADRSense</h2>
+<p class="meta">A machine learning drug safety tool for my B.Pharm capstone, built by a team of five under Dr. Mukund Handral. Give it a drug and a patient profile, and it predicts the most likely adverse drug reactions with a 0 to 10 risk index. It is built on real FDA FAERS data.</p>
+<div class="cta" style="margin:0 0 24px"><a class="btn fill" href="ADRSense_Thesis.pdf" target="_blank" rel="noopener">Read the thesis (PDF)</a></div>
+
+<div class="stats">
+<div class="card stat"><b data-to="54000">0</b><span>FAERS reports processed</span></div>
+<div class="card stat"><b data-to="5">0</b><span>patient factors modelled</span></div>
+<div class="card stat"><b data-to="6">0</b><span>test sessions, 10 drugs each</span></div>
+<div class="card stat"><b data-to="95" data-suf="%">0</b><span>peak accuracy, controlled test</span></div>
+</div>
+
+<h3 class="sub">How it works</h3>
+<div class="flow card">
+<ul class="steps" role="tablist" id="steps"></ul>
+<div class="detail" id="detail" aria-live="polite"></div>
+</div>
+
+<h3 class="sub">Data and results</h3>
+<div class="charts">
+<div class="card donut"><svg viewBox="0 0 120 120" aria-label="54,000 reports: 50,000 for training, 4,000 for reference and validation"><circle cx="60" cy="60" r="50" stroke="var(--teal)"/><circle id="dn" cx="60" cy="60" r="50" stroke="var(--p2)"/></svg>
+<div class="leg"><i style="background:var(--p2)"></i>50,000 training <i style="background:var(--teal);margin-left:10px"></i>4,000 reference</div></div>
+<div class="card"><div class="bars" id="bars"></div>
+<p class="cap">Tests 1 to 5: random splits, 48% to 66.6%. Test 6 (green): controlled test, 95%. Each session checked 10 drugs against known clinical outcomes.</p></div>
+</div>
+
+<h3 class="sub">Core scoring code</h3>
+<div class="card"><pre class="code"><span class="k">def</span> <span class="f">compute_faers_risk</span>(report_count, serious_pct):
+    freq = <span class="f">min</span>(report_count / <span class="n">500</span>, <span class="n">1.0</span>)
+    <span class="k">return</span> <span class="f">round</span>((<span class="n">0.7</span> * freq) + (<span class="n">0.3</span> * serious_pct), <span class="n">2</span>)
+
+<span class="c"># final = base x age x sex x route x dose x sequence</span>
+route_modifier = {<span class="n">"iv"</span>: <span class="n">1.3</span>, <span class="n">"im"</span>: <span class="n">1.1</span>, <span class="n">"oral"</span>: <span class="n">1.0</span>, <span class="n">"topical"</span>: <span class="n">0.6</span>}
+clinical_index = <span class="f">min</span>(score * <span class="n">10</span>, <span class="n">10</span>)  <span class="c"># Very Low ... Very High</span></pre></div>
+
+<div class="two" style="margin-top:22px">
+<div class="card"><h3>What I learned</h3><ul><li>Accuracy swung from 48% to 66.6% across random splits, so the model is sensitive to dataset distribution.</li><li>Age, sex and weight help, but do not fully explain ADR occurrence.</li><li>Fixing the drug lifted accuracy to 95%, which points to drug-specific models.</li></ul></div>
+<div class="card"><h3>What I'd build next</h3><ul><li>Drug-specific and demographically stratified models.</li><li>A heterogeneous graph neural network, as in PreciseADR.</li><li>Validation on real Indian hospital ADR data.</li></ul></div>
+</div>
+<ul class="tags"><li>Python</li><li>pandas</li><li>FAERS XML</li><li>RxNorm API</li><li>MedDRA terms</li><li>Machine learning</li><li>Excel export</li></ul>
+</section>
+
+<section id="more" class="reveal">
+<h2>Achievements</h2>
+<div class="ach"><div class="card"><b>GPAT qualified</b><span>Pharmacy aptitude test</span></div><div class="card"><b>NIPER JEE qualified</b><span>Merit list</span></div><div class="card"><b>First Prize</b><span>AUSHADIKSHA Capstone 2026</span></div></div>
+<div class="two">
+<div class="card"><h3>Skills</h3><ul><li>Python, SQL, R, Flask</li><li>SAS Base and Advanced</li><li>ML-based ADR prediction</li><li>FAERS data processing, RxNorm mapping</li></ul></div>
+<div class="card"><h3>Education and certificates</h3><ul><li>B.Pharm, PES University, 2026</li><li>SAS Programming (Alison)</li><li>Biostatistics (NPTEL, IIT Bombay)</li><li>Health research writing (ICMR-NIE)</li></ul></div>
+</div>
+</section>
+
+<footer id="contact" class="reveal">
+<h2>Let's talk</h2>
+<p>Want to talk drug safety, data or code? Reach out.</p>
+<div class="cta" style="justify-content:center"><a class="btn fill" href="mailto:you@example.com">Email me</a><a class="btn" href="https://linkedin.com/in/your-handle">LinkedIn</a><a class="btn" href="https://github.com/neopsha">GitHub</a></div>
+<p style="font-size:13px;margin-top:30px">Personal portfolio. Views are my own.</p>
+</footer>
+</div>
+
+<script>
+var R=matchMedia("(prefers-reduced-motion:reduce)").matches,root=document.documentElement,$=function(i){return document.getElementById(i)};
+var steps=[["FAERS XML intake","Streams 54,000 FDA adverse event reports one by one with iterparse, so large files never fill memory. 50,000 train the model; 4,000 are kept for reference and validation."],["Drug name cleaning","Lowercases, strips strengths and symbols, then maps brands and spellings to standard generic names through the RxNorm API, with results cached locally."],["Drug-ADR signal table","Pairs each drug with its reactions (MedDRA preferred terms) and records report count, seriousness rate and top reporting country."],["Patient input","The clinician enters the drug, age, sex, weight, route, dose, indication and drug sequence."],["Risk scoring","A base score from report volume and seriousness is multiplied by age, sex, route, dose and sequence modifiers to fit the patient."],["Prediction report","Returns the top 3 likely ADRs per patient with a 0 to 10 risk index, from Very Low to Very High, exported to Excel with a reference sheet."]];
+var ul=$("steps"),det=$("detail");
+function show(i){[].forEach.call(ul.children,function(li,j){li.firstChild.setAttribute("aria-selected",j===i)});det.innerHTML='<div class="swap"><h3>'+steps[i][0]+'</h3><p>'+steps[i][1]+'</p></div>'}
+steps.forEach(function(s,i){var li=document.createElement("li"),b=document.createElement("button");b.setAttribute("role","tab");b.textContent=(i+1)+". "+s[0];b.onclick=function(){show(i)};li.appendChild(b);ul.appendChild(li)});show(0);
+
+var rs=["Junior Programmer at GSK","Pharmacovigilance enthusiast","Drug safety ML builder","Python, SQL and SAS"],ri=0,ci=0,del=false,re=$("role");
+function type(){var w=rs[ri];if(R){re.textContent=w;return}ci+=del?-1:1;re.textContent=w.slice(0,ci);var t=del?35:75;
+if(!del&&ci===w.length){del=true;t=1400}else if(del&&ci===0){del=false;ri=(ri+1)%rs.length;t=300}setTimeout(type,t)}type();
+
+var sk=["Pharmacovigilance","ADR prediction","Machine learning","FAERS","RxNorm","Clinical data management","Python","SQL","SAS","R","pandas"],h="";
+for(var k=0;k<2;k++)sk.forEach(function(s){h+="<span>"+s+"</span>"});$("mq").innerHTML=h;
+
+$("theme").onclick=function(){root.dataset.theme=root.dataset.theme==="light"?"dark":"light"};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el)});
+addEventListener("scroll",function(){var d=root.scrollHeight-innerHeight;$("prog").style.width=(d>0?scrollY/d*100:0)+"%"},{passive:true});
+
+function count(el){var to=+el.dataset.to,suf=el.dataset.suf||"",t0=null;if(R){el.textContent=to.toLocaleString()+suf;return}
+(function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1500,1),e=1-Math.pow(1-p,3);el.textContent=Math.round(to*e).toLocaleString()+suf;if(p<1)requestAnimationFrame(f)})(performance.now())}
+var so=new IntersectionObserver(function(es,o){es.forEach(function(e){if(e.isIntersecting){count(e.target);o.unobserve(e.target)}})},{threshold:.6});
+document.querySelectorAll(".stat b").forEach(function(b){so.observe(b)});
+
+var bd=[63,54,48,55,66.6,95],bx=$("bars");
+bd.forEach(function(v,i){var r=document.createElement("div");r.className="bar"+(i===5?" hl":"");r.innerHTML='<span>Test '+(i+1)+'</span><div class="t"><i data-w="'+v+'"></i></div><b>'+v+'%</b>';bx.appendChild(r)});
+new IntersectionObserver(function(es,o){if(es[0].isIntersecting){bx.querySelectorAll("i").forEach(function(e,i){setTimeout(function(){e.style.width=e.dataset.w+"%"},i*120)});o.disconnect()}},{threshold:.3}).observe(bx);
+
+
+
+var gl=$("glow");
+if(!R&&matchMedia("(pointer:fine)").matches){addEventListener("mousemove",function(e){gl.style.left=e.clientX+"px";gl.style.top=e.clientY+"px"})}
+
+var pc=$("pc"),px=pc.getContext("2d"),PW,PH,ps=[],mx=-999,my=-999;
+function psz(){PW=pc.width=innerWidth;PH=pc.height=innerHeight}psz();addEventListener("resize",psz);
+addEventListener("mousemove",function(e){mx=e.clientX;my=e.clientY});
+for(var q=0;q<(innerWidth<700?28:55);q++)ps.push({x:Math.random()*PW,y:Math.random()*PH,vx:(Math.random()-.5)*.35,vy:(Math.random()-.5)*.35});
+function pl(){px.clearRect(0,0,PW,PH);
+ps.forEach(function(p,i){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>PW)p.vx*=-1;if(p.y<0||p.y>PH)p.vy*=-1;
+px.fillStyle="rgba(170,140,255,.55)";px.beginPath();px.arc(p.x,p.y,1.8,0,6.28);px.fill();
+for(var j=i+1;j<ps.length;j++){var o=ps[j],d=Math.hypot(p.x-o.x,p.y-o.y);if(d<120){px.strokeStyle="rgba(150,120,255,"+(.22*(1-d/120))+")";px.beginPath();px.moveTo(p.x,p.y);px.lineTo(o.x,o.y);px.stroke()}}
+var dm=Math.hypot(p.x-mx,p.y-my);if(dm<170){px.strokeStyle="rgba(192,107,255,"+(.5*(1-dm/170))+")";px.beginPath();px.moveTo(p.x,p.y);px.lineTo(mx,my);px.stroke()}});
+if(!R)requestAnimationFrame(pl)}pl();
+</script>
+</body>
+</html>
